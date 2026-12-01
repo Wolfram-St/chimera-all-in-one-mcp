@@ -25194,6 +25194,13 @@
   },
   {
     "category": "🎥 <a name=\"multimedia-process\"></a>Multimedia Process",
+    "description": "labs/editin-record MCP server](https://glama.ai/mcp/servers/editin-labs/editin-record/badges/score.svg)](https://glama.ai/mcp/servers/editin-labs/editin-record) 📇 🏠 🍎 🐧 - Open-source AI screen recorder: agents record 60 fps web demos with auto-zoom and 9:16 exports.",
+    "name": "editin-labs/editin-record",
+    "tags": "[![editin",
+    "url": "https://github.com/editin-labs/editin-record"
+  },
+  {
+    "category": "🎥 <a name=\"multimedia-process\"></a>Multimedia Process",
     "description": "//glama.ai/mcp/servers/editmamei/editmamei/badges/score.svg)](https://glama.ai/mcp/servers/editmamei/editmamei) 📇 🏠 🍎 🪟 - Natural-language interface for Adobe Photoshop that plans edits and executes them with native Photoshop tools rather than generative AI.",
     "name": "editmamei/editmamei",
     "tags": "[![editmamei/editmamei MCP server](https",
