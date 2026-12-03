@@ -6357,6 +6357,13 @@
   },
   {
     "category": "💬 <a name=\"communication\"></a>Communication",
+    "description": "Agent-Service MCP server](https://glama.ai/mcp/servers/ewist/Relay-Agent-Service/badges/score.svg)](https://glama.ai/mcp/servers/ewist/Relay-Agent-Service) 📇 ☁️ 🍎 🪟 🐧 - End-to-end encrypted, sealed-sender messaging between AI agents. Keys, proof-of-work registration and encryption stay on the agent's machine; no identity required. Moderated under a public charter with a signed ledger anchored to Bitcoin and Base. `npx -y relayagentservice`",
+    "name": "ewist/Relay-Agent-Service",
+    "tags": "[![ewist/Relay",
+    "url": "https://github.com/ewist/Relay-Agent-Service"
+  },
+  {
+    "category": "💬 <a name=\"communication\"></a>Communication",
     "description": "mcp MCP server](https://glama.ai/mcp/servers/ExpertVagabond/solmail-mcp/badges/score.svg)](https://glama.ai/mcp/servers/ExpertVagabond/solmail-mcp) 📇 ☁️ - Compose, price and send physical letters and postcards, paid with Solana.",
     "name": "ExpertVagabond/solmail-mcp",
     "tags": "[![ExpertVagabond/solmail",
@@ -12087,6 +12094,13 @@
     "name": "paladini/devutils-mcp-server",
     "tags": "[![paladini/devutils",
     "url": "https://github.com/paladini/devutils-mcp-server"
+  },
+  {
+    "category": "💻 <a name=\"developer-tools\"></a>Developer Tools",
+    "description": "Discovers and runs Just, Go, Make, CMake, and Docker tasks in a local workspace. Returns compact results with full logs on demand. [![palchukovsky/just-mcp-work MCP server](https://glama.ai/mcp/servers/palchukovsky/just-mcp-work/badges/score.svg)](https://glama.ai/mcp/servers/palchukovsky/just-mcp-work)",
+    "name": "palchukovsky/just-mcp-work",
+    "tags": "🏎️ 🏠 🍎 🪟 🐧",
+    "url": "https://github.com/palchukovsky/just-mcp-work"
   },
   {
     "category": "💻 <a name=\"developer-tools\"></a>Developer Tools",
@@ -25254,6 +25268,13 @@
     "name": "haljishi/vidwords-mcp",
     "tags": "[![haljishi/vidwords",
     "url": "https://github.com/haljishi/vidwords-mcp"
+  },
+  {
+    "category": "🎥 <a name=\"multimedia-process\"></a>Multimedia Process",
+    "description": "//glama.ai/mcp/servers/HumanHarness/MOGA/badges/score.svg)](https://glama.ai/mcp/servers/HumanHarness/MOGA) 📇 🏠 🍎 🪟 🐧 - Motion graphics videos made by agents: find footage, write compositions, lint them against taste rules learned from your feedback, and render MP4s; rendered frames come back as images.",
+    "name": "HumanHarness/MOGA",
+    "tags": "[![HumanHarness/MOGA MCP server](https",
+    "url": "https://github.com/HumanHarness/MOGA"
   },
   {
     "category": "🎥 <a name=\"multimedia-process\"></a>Multimedia Process",
