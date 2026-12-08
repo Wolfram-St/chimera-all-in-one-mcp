@@ -1674,6 +1674,13 @@
   },
   {
     "category": "🎨 <a name=\"art-and-culture\"></a>Art & Culture",
+    "description": "Live MCP server](https://glama.ai/mcp/servers/HIIIOCG/Yugodo-Live/badges/score.svg)](https://glama.ai/mcp/servers/HIIIOCG/Yugodo-Live) 🎖️ 🦀 🏠 🍎 🪟 - Drive a real-time 3D VRM avatar window for VTuber streaming: switch characters, move the camera and key light, take a screenshot to check the result, and undo any change. Spout output for OBS.",
+    "name": "HIIIOCG/Yugodo-Live",
+    "tags": "[![HIIIOCG/Yugodo",
+    "url": "https://github.com/HIIIOCG/Yugodo-Live"
+  },
+  {
+    "category": "🎨 <a name=\"art-and-culture\"></a>Art & Culture",
     "description": "MCP MCP server](https://glama.ai/mcp/servers/hjbaard/SolidWorks-MCP/badges/score.svg)](https://glama.ai/mcp/servers/hjbaard/SolidWorks-MCP) 🐍 🏠 🪟 - Drive a running SolidWorks from an agent over COM: 86 tools for parametric parts and assemblies (extrude, revolve, sweep, loft, holes on any face, ribs, fillets, shells, patterns, mates, joints checked over their range, interference checks, STEP/STL export). Every modelling call returns measured volume and bounding box, so the agent can verify its own work.",
     "name": "hjbaard/SolidWorks-MCP",
     "tags": "[![hjbaard/SolidWorks",
@@ -2700,6 +2707,13 @@
     "name": "rewire-bio/genomics-mcp",
     "tags": "[![Genomics MCP server](https",
     "url": "https://github.com/rewire-bio/genomics-mcp"
+  },
+  {
+    "category": "<a name=\"bio\"></a>Biology, Medicine and Bioinformatics",
+    "description": "AI MCP server](https://glama.ai/mcp/servers/RohanRajesh55/MediSense-AI/badges/score.svg)](https://glama.ai/mcp/servers/RohanRajesh55/MediSense-AI) 🐍 🏠 ☁️ 🍎 🪟 🐧 - Clinical medication safety, OpenFDA drug labels & FAERS reaction signals, ClinicalTrials.gov v2 studies, PubMed citations, deterministic negation-aware red-flag screening, and citation verification (zero-LLM, MIT).",
+    "name": "RohanRajesh55/MediSense-AI",
+    "tags": "[![RohanRajesh55/MediSense",
+    "url": "https://github.com/RohanRajesh55/MediSense-AI"
   },
   {
     "category": "<a name=\"bio\"></a>Biology, Medicine and Bioinformatics",
