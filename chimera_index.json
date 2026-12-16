@@ -26538,6 +26538,13 @@
   },
   {
     "category": "🔬 <a name=\"research\"></a>Research",
+    "description": "read MCP server](https://glama.ai/mcp/servers/sbanthia92/second-read/badges/score.svg)](https://glama.ai/mcp/servers/sbanthia92/second-read) 🐍 🏠 🍎 🪟 🐧 - Reviews a draft like a careful editor: fact-checks each claim against the web with cited sources, builds the strongest counter-case, copy edits and flags unoriginal lines. Runs locally on your own Anthropic key.",
+    "name": "sbanthia92/second-read",
+    "tags": "[![sbanthia92/second",
+    "url": "https://github.com/sbanthia92/second-read"
+  },
+  {
+    "category": "🔬 <a name=\"research\"></a>Research",
     "description": "web-mcp MCP server](https://glama.ai/mcp/servers/Scormave/gramps-web-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Scormave/gramps-web-mcp) #️⃣ 🏠 🍎 🪟 🐧 - Gramps Web genealogy: search and edit family tree records, explore ancestors, descendants, relationships and timelines, and read media with privacy-aware previews. Includes a read-only mode and Claude Desktop bundles.",
     "name": "Scormave/gramps-web-mcp",
     "tags": "[![Scormave/gramps",
@@ -35404,6 +35411,13 @@
     "name": "manueltarouca/qbt-kit",
     "tags": "[![manueltarouca/qbt",
     "url": "https://github.com/manueltarouca/qbt-kit"
+  },
+  {
+    "category": "🛠️ <a name=\"other-tools-and-integrations\"></a>Other Tools and Integrations",
+    "description": "mcp MCP server](https://glama.ai/mcp/servers/andronaft/poolpro-mcp/badges/score.svg)](https://glama.ai/mcp/servers/andronaft/poolpro-mcp) 🐍 🏠 🍎 🪟 🐧 - Pool chemistry from a water test: doses of chlorine, acid, soda ash, baking soda, calcium, stabilizer and salt for the strength on your label, free chlorine targets by CYA, CSI and LSI water balance, and pool volume from its shape.",
+    "name": "andronaft/poolpro-mcp",
+    "tags": "[![andronaft/poolpro",
+    "url": "https://github.com/andronaft/poolpro-mcp"
   },
   {
     "category": "🛠️ <a name=\"other-tools-and-integrations\"></a>Other Tools and Integrations",
